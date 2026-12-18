@@ -1,2 +1,18 @@
 # classroom-games-2
-Game files for Unblocked Games Classroom (batch 2)
+
+Game files for [unblockedgamesclassroom.github.io](https://unblockedgamesclassroom.github.io),
+batch 2 (started 2026-12-18 when classroom-games approached the ~800 MB target).
+Served at `unblockedgamesclassroom.github.io/classroom-games-2/<slug>/`, iframe only.
+
+Same tooling as classroom-games: `migrate.py`, `games-manifest.json`,
+`.github/workflows/migrate.yml`, `.nojekyll`. Pages: deploy from `main`, root.
+Rules: target <=800 MB per repo, single file <100 MB, never name a repo after a
+site path. Play-test every game on its GitHub path before publishing its page.
+
+Daily add 2026-12-18: highway-traffic (14 files, req_7d 339, local crawl
+14/14 files 31.9/31.9 MB) + bouncy-basketball (22 files, req_7d 339, local
+crawl 16/22 files 9.7/25.7 MB, core Unity files present). Superbike
+(req_7d 373) skipped: source race scene reached but player input could not
+be verified. Car vs Police / Brawl Stars / Spaceflight Simulator skipped:
+crawler captures almost none of their files. Live GitHub play-test decides
+publishing.

@@ -1,0 +1,14 @@
+[
+ {
+  "slug": "highway-traffic",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/highway-traffic/",
+  "expected_files": 14,
+  "expected_bytes": 31902491
+ },
+ {
+  "slug": "bouncy-basketball",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/bouncy-basketball/",
+  "expected_files": 22,
+  "expected_bytes": 25696983
+ }
+]
