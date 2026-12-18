@@ -16,3 +16,7 @@ crawl 16/22 files 9.7/25.7 MB, core Unity files present). Superbike
 be verified. Car vs Police / Brawl Stars / Spaceflight Simulator skipped:
 crawler captures almost none of their files. Live GitHub play-test decides
 publishing.
+Update 2026-12-18: highway-traffic GitHub copy is domain-locked ("Invalid
+domain" on SELECT MODE, driving never starts on github.io) so it will NOT be
+published. Replaced by wave-rider (7 files, req_7d 340, local crawl 7/7
+files 71.1/71.1 MB). Live GitHub play-test decides publishing.

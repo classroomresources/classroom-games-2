@@ -10,5 +10,11 @@
   "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/bouncy-basketball/",
   "expected_files": 22,
   "expected_bytes": 25696983
+ },
+ {
+  "slug": "wave-rider",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/wave-rider/",
+  "expected_files": 7,
+  "expected_bytes": 71118424
  }
 ]
