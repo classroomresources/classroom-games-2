@@ -40,5 +40,29 @@
   "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/8-ball-pool/",
   "expected_files": 7,
   "expected_bytes": 27395764
+ },
+ {
+  "slug": "boat-racing",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/boat-racing/",
+  "expected_files": 19,
+  "expected_bytes": 91084704
+ },
+ {
+  "slug": "chicken-royale",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/chicken-royale/",
+  "expected_files": 16,
+  "expected_bytes": 71944740
+ },
+ {
+  "slug": "bloxorz",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/bloxorz/",
+  "expected_files": 13,
+  "expected_bytes": 38024046
+ },
+ {
+  "slug": "madalin-stunt-cars-2",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/madalin-stunt-cars-2/",
+  "expected_files": 10,
+  "expected_bytes": 42833072
  }
 ]

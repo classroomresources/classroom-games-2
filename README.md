@@ -22,3 +22,4 @@ published. Replaced by wave-rider (7 files, req_7d 340, local crawl 7/7
 files 71.1/71.1 MB). Live GitHub play-test decides publishing.
 
 Daily add 2026-12-19 candidates: sandbox (req_7d 335) + traffic-jam-3d (316) + oops-no-brakes (315) + 8-ball-pool (279 backup). Escape Road 3/Bus Simulator/Search for the Needle skipped today: 100MB+ total size. Live GitHub play-test decides which 2 publish.
+Update 2026-12-19: sandbox stalled at full loading bar, oops-no-brakes black screen, 8-ball-pool Ruffle wasm chunk missing — none published. Traffic Jam 3D play-verified to cockpit gameplay. Next candidates added: boat-racing (284), chicken-royale (279), bloxorz (270), madalin-stunt-cars-2 (267).
