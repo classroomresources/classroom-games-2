@@ -16,5 +16,29 @@
   "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/wave-rider/",
   "expected_files": 7,
   "expected_bytes": 71118424
+ },
+ {
+  "slug": "sandbox",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/sandbox/",
+  "expected_files": 11,
+  "expected_bytes": 40960473
+ },
+ {
+  "slug": "traffic-jam-3d",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/traffic-jam-3d/",
+  "expected_files": 12,
+  "expected_bytes": 43822505
+ },
+ {
+  "slug": "oops-no-brakes",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/oops-no-brakes/",
+  "expected_files": 10,
+  "expected_bytes": 46649303
+ },
+ {
+  "slug": "8-ball-pool",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/8-ball-pool/",
+  "expected_files": 7,
+  "expected_bytes": 27395764
  }
 ]
