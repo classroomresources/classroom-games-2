@@ -64,5 +64,41 @@
   "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/madalin-stunt-cars-2/",
   "expected_files": 10,
   "expected_bytes": 42833072
+ },
+ {
+  "slug": "super-star-car",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/super-star-car/",
+  "expected_files": 20,
+  "expected_bytes": 81941538
+ },
+ {
+  "slug": "top-speed-3d",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/top-speed-3d/",
+  "expected_files": 22,
+  "expected_bytes": 67644123
+ },
+ {
+  "slug": "rocket-soccer-derby",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/rocket-soccer-derby/",
+  "expected_files": 22,
+  "expected_bytes": 58026048
+ },
+ {
+  "slug": "2-minute-football",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/2-minute-football/",
+  "expected_files": 19,
+  "expected_bytes": 28208485
+ },
+ {
+  "slug": "burrito-bison-3",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/burrito-bison-3/",
+  "expected_files": 10,
+  "expected_bytes": 33309871
+ },
+ {
+  "slug": "raccoon-racing",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/raccoon-racing/",
+  "expected_files": 8,
+  "expected_bytes": 34417803
  }
 ]
