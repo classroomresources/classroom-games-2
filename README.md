@@ -35,3 +35,7 @@ crawler-poor (car-vs-police/brawl-stars/spaceflight), 100MB+ totals
 gambling/adult/obscure (dice-a-million/push-your-luck/bitlife/
 windows-11-simulator/9007199254740992), red-vs-blue-4 shooter.
 Live GitHub play-test decides which 2 publish.
+Update 2026-12-20: top-speed-3d + rocket-soccer-derby play-verified to
+gameplay on GitHub and published (catalog 112). super-star-car blank
+white page, 2-minute-football stalled at 0%, burrito-bison-3 belt-splash
+stall, raccoon-racing Ruffle wasm missing - none published.
