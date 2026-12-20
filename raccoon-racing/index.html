@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+<title>Raccoon Racing</title>
+<link rel="icon" href="data:,"/>
+<style>
+html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:#000}
+#container{width:100%;height:100%;background:#000}
+ruffle-player{width:100%;height:100%;display:block}
+</style>
+<script src="ruffle/ruffle.js"></script>
+</head>
+<body>
+<div id="container"></div>
+<script>
+/* Self-hosted edition: the original launcher was a Turkish "CLICK TO PLAY"
+   page that injected the game into a blob-URL iframe. That design was broken
+   two ways: (1) the gameHTML template literal contained a literal closing
+   script tag which terminates the outer script block during HTML parsing, and
+   (2) relative URLs inside a blob: document cannot resolve to the game
+   files. Replaced with a direct Ruffle embed of the local SWF. No external
+   URLs remain; the jsDelivr style.css the old launcher referenced was
+   launcher-only styling and is intentionally dropped. The mirror's own
+   Ruffle build (2024-11-20) was incomplete — it lazy-loads core chunks and
+   .wasm files the mirror never captured — so the bundle ships the complete Ruffle 2025-03-04
+   player set (ruffle.js + 2 core chunks + 2 .wasm), already verified
+   working on this VM in the achilles repair. The SWF itself was truncated
+   in the mirror (30 KB of 9.5 MB declared) and was re-fetched complete from
+   jsDelivr (adsenxes/xt@main) on 2026-12-02 and verified by zlib eof check. */
+window.RufflePlayer = window.RufflePlayer || {};
+var ruffle = window.RufflePlayer.newest();
+var player = ruffle.createPlayer();
+document.getElementById("container").appendChild(player);
+player.load({
+  url: "adsenxes/xt@main/raccon-raicng.swf",
+  autoplay: "on",
+  backgroundColor: "#000000",
+  allowScriptAccess: false
+});
+</script>
+</body>
+</html>
