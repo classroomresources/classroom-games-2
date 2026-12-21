@@ -52,3 +52,7 @@ basketball-legends/stunt-dirt-bike/bloons-td-5 Ruffle wasm missing -
 none published. Next candidates: red-ball (222), car-ball-3d (221),
 escape-road (221), golf-orbit (215), mx-offroad-mountain-bike (211),
 scrap-metal-3 (204).
+Update 2026-12-21: super-liquid-soccer + scrap-metal-3 play-verified
+to gameplay and published (catalog 114). Round 2 stalls: red-ball
+Ruffle wasm, car-ball-3d splash, escape-road input unresponsive,
+golf-orbit Unity gzip, mx-offroad-mountain-bike loading stall.
