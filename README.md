@@ -46,3 +46,9 @@ super-liquid-soccer (223) + bloons-td-5 (223). Higher-demand skips:
 horror/gambling/obscure, known stalls/domain-locked/crawler-poor,
 100MB+ totals, shooter/crime/simulator wrappers, slope-plus duplicate.
 Live GitHub play-test decides which 2 publish.
+Update 2026-12-21: super-liquid-soccer play-verified to gameplay.
+funny-puzzles Unity gzip parse error, real-pool-3d splash stall,
+basketball-legends/stunt-dirt-bike/bloons-td-5 Ruffle wasm missing -
+none published. Next candidates: red-ball (222), car-ball-3d (221),
+escape-road (221), golf-orbit (215), mx-offroad-mountain-bike (211),
+scrap-metal-3 (204).

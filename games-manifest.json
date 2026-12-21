@@ -136,5 +136,41 @@
   "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/bloons-td-5/",
   "expected_files": 8,
   "expected_bytes": 38897241
+ },
+ {
+  "slug": "red-ball",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/red-ball/",
+  "expected_files": 8,
+  "expected_bytes": 28841199
+ },
+ {
+  "slug": "car-ball-3d",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/car-ball-3d/",
+  "expected_files": 13,
+  "expected_bytes": 40024988
+ },
+ {
+  "slug": "escape-road",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/escape-road/",
+  "expected_files": 23,
+  "expected_bytes": 29211409
+ },
+ {
+  "slug": "golf-orbit",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/golf-orbit/",
+  "expected_files": 16,
+  "expected_bytes": 42084845
+ },
+ {
+  "slug": "mx-offroad-mountain-bike",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/mx-offroad-mountain-bike/",
+  "expected_files": 10,
+  "expected_bytes": 61125776
+ },
+ {
+  "slug": "scrap-metal-3",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/scrap-metal-3/",
+  "expected_files": 20,
+  "expected_bytes": 51674592
  }
 ]
