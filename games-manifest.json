@@ -100,5 +100,41 @@
   "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/raccoon-racing/",
   "expected_files": 8,
   "expected_bytes": 34417803
+ },
+ {
+  "slug": "funny-puzzles",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/funny-puzzles/",
+  "expected_files": 11,
+  "expected_bytes": 21676241
+ },
+ {
+  "slug": "real-pool-3d",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/real-pool-3d/",
+  "expected_files": 16,
+  "expected_bytes": 52400223
+ },
+ {
+  "slug": "basketball-legends",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/basketball-legends/",
+  "expected_files": 9,
+  "expected_bytes": 31063011
+ },
+ {
+  "slug": "stunt-dirt-bike",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/stunt-dirt-bike/",
+  "expected_files": 8,
+  "expected_bytes": 28516899
+ },
+ {
+  "slug": "super-liquid-soccer",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/super-liquid-soccer/",
+  "expected_files": 10,
+  "expected_bytes": 28413368
+ },
+ {
+  "slug": "bloons-td-5",
+  "prefix_url": "https://assets.unblockedgamesclassroom.com/games/mirror/bloons-td-5/",
+  "expected_files": 8,
+  "expected_bytes": 38897241
  }
 ]

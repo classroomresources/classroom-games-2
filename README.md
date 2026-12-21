@@ -39,3 +39,10 @@ Update 2026-12-20: top-speed-3d + rocket-soccer-derby play-verified to
 gameplay on GitHub and published (catalog 112). super-star-car blank
 white page, 2-minute-football stalled at 0%, burrito-bison-3 belt-splash
 stall, raccoon-racing Ruffle wasm missing - none published.
+
+Daily add 2026-12-21 candidates: funny-puzzles (req_7d 244) +
+real-pool-3d (240) + basketball-legends (234) + stunt-dirt-bike (225) +
+super-liquid-soccer (223) + bloons-td-5 (223). Higher-demand skips:
+horror/gambling/obscure, known stalls/domain-locked/crawler-poor,
+100MB+ totals, shooter/crime/simulator wrappers, slope-plus duplicate.
+Live GitHub play-test decides which 2 publish.
